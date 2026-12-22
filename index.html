@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#05030f">
-  <meta name="description" content="Portfólio de Guto Codes, engenheiro de software com foco em backend e engenharia de dados.">
-  <title>Guto Codes — Software Engineer</title>
+  <meta name="description" content="Portfólio de Guto Codes, engenheiro de software com foco em inteligência artificial (AI Engineering).">
+  <title>Guto Codes — Software Engineer | AI Engineering</title>
   <style>
     :root {
       color-scheme: dark;
@@ -97,7 +97,7 @@
     <section id="inicio" aria-labelledby="intro-title">
       <canvas id="orb" aria-hidden="true"></canvas><div class="eyebrow">Guto Codes · SOFTWARE ENGINEERING</div>
       <h1 id="intro-title">Construindo software para resolver <em>problemas reais.</em></h1>
-      <p class="intro">Engenheiro de Software com foco em Backend e Engenharia de Dados. Desenvolvo sistemas, integrações e automações usando Python, TypeScript, PostgreSQL e tecnologias open source.</p>
+      <p class="intro">Engenheiro de Software com foco em AI Engineering. Desenvolvo sistemas inteligentes, integrações e automações com inteligência artificial, Python, TypeScript e tecnologias open source.</p>
       <div class="actions">
         <a class="button primary" href="#projetos">Ver projetos <span aria-hidden="true">&nbsp;↓</span></a>
         <a class="button" href="https://github.com/celsonaemen">Meu GitHub <span aria-hidden="true">&nbsp;↗</span></a>
@@ -107,7 +107,7 @@
     <section id="projetos" aria-labelledby="projects-title">
       <div class="section-heading">
         <div><div class="eyebrow">Em destaque</div><h2 id="projects-title">Projetos selecionados</h2></div>
-        <p class="section-note">Código, dados e sistemas.</p>
+        <p class="section-note">Software, inteligência artificial e sistemas.</p>
       </div>
       <div class="projects">
         <article class="card">
@@ -135,8 +135,8 @@
 
     <section aria-labelledby="terminal-title"><div class="section-heading"><h2 id="terminal-title">Terminal interativo</h2></div><div class="terminal"><pre id="output" aria-live="polite">Guto Codes OS // online\nDigite help para listar comandos.</pre><form id="terminal-form"><label for="command">guest@ guto:~$</label><input id="command" autocomplete="off" spellcheck="false" aria-label="Comando"></form></div></section><section id="sobre" aria-labelledby="about-title">
       <div class="about-grid">
-        <div><div class="eyebrow">Um pouco sobre mim</div><h2 id="about-title">Backend, dados e automação.</h2>
-          <p>Gosto de transformar problemas complexos em soluções práticas: APIs, integrações, pipelines de dados e ferramentas que ajudam pessoas e equipes. Também contribuo com projetos open source e mantenho projetos de pesquisa técnica.</p>
+        <div><div class="eyebrow">Um pouco sobre mim</div><h2 id="about-title">Software Engineering & AI Engineering.</h2>
+          <p>Meu foco é engenharia de software aplicada à inteligência artificial: sistemas inteligentes, integração de modelos de IA, APIs e automação. Também contribuo com projetos open source e mantenho projetos de pesquisa técnica.</p>
         </div>
         <div><div class="eyebrow">Tecnologias</div>
           <div class="stack"><span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Flask</span><span class="tag">NestJS</span><span class="tag">React</span><span class="tag">Pandas</span><span class="tag">Airflow</span><span class="tag">Docker</span><span class="tag">Git</span></div>
@@ -154,6 +154,6 @@
   <footer><div class="wrap">© 2026 Guto Codes · Feito com HTML, CSS e JavaScript.</div></footer>
 <script>
 (()=>{const c=document.getElementById('orb'),ctx=c.getContext('2d');if(!ctx)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const count=innerWidth<680?3200:6500;const pts=Array.from({length:count},(_,i)=>({a:Math.random()*Math.PI*2,b:Math.acos(2*Math.random()-1),j:Math.random(),band:i%5}));let w,h;function resize(){const d=Math.min(devicePixelRatio,1.5);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;ctx.setTransform(d,0,0,d,0,0)}resize();addEventListener('resize',()=>{resize();if(reduced)draw(0)});let mx=0;addEventListener('pointermove',e=>mx=(e.clientX/innerWidth-.5)*.5);function draw(ms){const t=ms*.00035;ctx.clearRect(0,0,w,h);const r=Math.min(w,h)*.36;for(const p of pts){const a=p.a+t*.6,b=p.b;const wave=Math.sin(a*3+b*5+t*2+p.band)*.14+Math.cos(b*8-a*2+t)*.08;const rr=r*(1+wave);let x=rr*Math.sin(b)*Math.cos(a),y=rr*Math.cos(b),z=rr*Math.sin(b)*Math.sin(a);const tilt=.35+mx;const yy=y*Math.cos(tilt)-z*Math.sin(tilt);z=y*Math.sin(tilt)+z*Math.cos(tilt);const scale=3*r/(3*r-z);const depth=(z/r+1)/2;const ribbon=Math.sin(b*9+a*2+t+p.band*.3);if(ribbon<-.45&&p.j>.13)continue;ctx.fillStyle=p.band%3===0?'#f45cde':p.band%3===1?'#26e8ff':'#b7dfff';ctx.globalAlpha=Math.max(.08,Math.min(.9,depth*.65+p.j*.22));const size=.45+depth*.8;ctx.fillRect(w/2+x*scale,h/2+yy*scale,size,size)}ctx.globalAlpha=1;if(!reduced)requestAnimationFrame(draw)}draw(0)})();
-(()=>{const form=document.getElementById('terminal-form'),input=document.getElementById('command'),out=document.getElementById('output');const commands={help:'help | about | projects | stack | contact | clear',about:'Guto Codes — Backend, dados e automação.',projects:'Orion | ETL-Manhu-MG | Gestão de solicitações | Acer A315-56 Control',stack:'Python, TypeScript, PostgreSQL, Docker, Git',contact:'github.com/celsonaemen'};form.addEventListener('submit',e=>{e.preventDefault();const cmd=input.value.trim().toLowerCase();input.value='';if(cmd==='clear'){out.textContent='';return}out.textContent=(out.textContent+'\n$ '+cmd+'\n'+(Object.prototype.hasOwnProperty.call(commands,cmd)?commands[cmd]:'Comando desconhecido. Digite help.')).split('\n').slice(-12).join('\n')})})();
+(()=>{const form=document.getElementById('terminal-form'),input=document.getElementById('command'),out=document.getElementById('output');const commands={help:'help | about | projects | stack | contact | clear',about:'Guto Codes — Software Engineering & AI Engineering.',projects:'Orion | ETL-Manhu-MG | Gestão de solicitações | Acer A315-56 Control',stack:'Python, TypeScript, PostgreSQL, Docker, Git',contact:'github.com/celsonaemen'};form.addEventListener('submit',e=>{e.preventDefault();const cmd=input.value.trim().toLowerCase();input.value='';if(cmd==='clear'){out.textContent='';return}out.textContent=(out.textContent+'\n$ '+cmd+'\n'+(Object.prototype.hasOwnProperty.call(commands,cmd)?commands[cmd]:'Comando desconhecido. Digite help.')).split('\n').slice(-12).join('\n')})})();
 </script></body>
 </html>
